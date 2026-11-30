@@ -27,60 +27,52 @@ class Bill:
             return Data
     def generate_bill(self):
         data=self.read()
-        Data=self.read_order()
-        Bill={}
-        id=int(input("ENTER Order Id : "))
-        # item=input("ENTER ITEM NAME : ")
-        # while True:
-        #     quantity=input("ENTER QUANTITY : ")
-        #     if quantity=="HALF":
-        #         qyt=0.5
-        #         break
-        #     if quantity=="FULL":
-        #         qyt=1.5
-        #         break
-        #     else:
-        #         print("INVALID QUANTITY")
-        # p=input("ENTER PRICE : ")
-        # if p.isdigit():
-        #     price=int(p)
-        # date=datetime.datetime.now()
+        try:
+            Data=self.read_order()
+            Bill={}
+            id=int(input("ENTER Order Id : "))
+    
 
-        for i in Data:
-            if i["ID"]==id  :
-               subtotal = i["PRICE"]
-               gst = subtotal * 8 / 100
-               total_price = subtotal + gst
-               break
-        else:
-            print("ORDER IS INCORRECT")
-            with open(error,"a") as file:
-                file.write(f"[str{self.date}] [error] {id}")
-        for i in Data:
-            Bill={
-                "ITEM":i["ORDER"],
-                "QUANTITY":i["QUANTITY"],
-                "PRICE":total_price,
-                "ID":id
-            }
-            data.append(Bill)
-            self.write(data)
-            print("BILL GENERATE SUCCESSFULLY")
-        
-        print("===========: BILL GENERATE SUCCESSFULLY :===========")
-    def send(self):
-        data=self.read()
-        Data=self.read_order()
-        print("="*60)
-        print("                                BILL                                 ")
-        print("="*60)
-        print(f"{"ITEM":<30}{"QUANTITYT":<15}{"PRICE":<15}")
-        for i in Data:
-            print(f"{i["ORDER"]:<30}{i["QUANTITY"]:<15}{i["PRICE"]:<15}")
-            print(f"{"gst":<44} {"8%"}")
-            print("-"*60)
-            for i in data:
-                print(f"{"GRAND TOTAL":<45}{i["PRICE"]:<15}")
-            print("="*60)
+            for i in Data:
+                if i["ID"]==id  :
+                    subtotal = i["PRICE"]
+                    gst = subtotal * 8 / 100
+                    total_price = subtotal + gst
+                    break
+            else:
+                print("ORDER IS INCORRECT")
+                with open(error,"a") as file:
+                    file.write(f"[str{self.date}] [error] {id}")
+            for i in Data:
+                Bill={
+                    "ITEM":i["ORDER"],
+                    "QUANTITY":i["QUANTITY"],
+                    "PRICE":total_price,
+                    "ID":id
+                }
+                data.append(Bill)
+                self.write(data)
+                print("BILL GENERATE SUCCESSFULLY")
+
             
+            print("===========: BILL GENERATE SUCCESSFULLY :===========")
+        except Exception as e:
+                            print("error",e)
+    def send(self):
+        try:
+            data=self.read()
+            Data=self.read_order()
+            print("="*60)
+            print("                                BILL                                 ")
+            print("="*60)
+            print(f"{"ITEM":<30}{"QUANTITYT":<15}{"PRICE":<15}")
+            for i in Data:
+                print(f"{i["ORDER"]:<30}{i["QUANTITY"]:<15}{i["PRICE"]:<15}")
+                print(f"{"gst":<44} {"8%"}")
+                print("-"*60)
+                for i in data:
+                    print(f"{"GRAND TOTAL":<45}{i["PRICE"]:<15}")
+                print("="*60)
+        except Exception as e:
+            print("error",e)        
 
