@@ -1,0 +1,32 @@
+[
+    {
+        "S.NO": 1,
+        "NAME": "AFREEN",
+        "PHONE_NUMBER": 7665410782,
+        "GUESTS_NUMBER": 2,
+        "TABLE_NUMBER": 2,
+        "DATE": "27-11-2026",
+        "TIME": "4 PM",
+        "ID": 60555
+    },
+    {
+        "S.NO": 2,
+        "NAME": "YESNA",
+        "PHONE_NUMBER": 987654321,
+        "GUESTS_NUMBER": 4,
+        "TABLE_NUMBER": 4,
+        "DATE": "27-11-2026",
+        "TIME": "4 PM",
+        "ID": 37123
+    },
+    {
+        "S.NO": 3,
+        "NAME": "BHURI",
+        "PHONE_NUMBER": 1234567890,
+        "GUESTS_NUMBER": 2,
+        "TABLE_NUMBER": 2,
+        "DATE": "27-11-2026",
+        "TIME": "4 AM",
+        "ID": 62126
+    }
+]

@@ -1,0 +1,25 @@
+[
+    {
+        "NAME": "afreen",
+        "EMAIL": "afreen@gmail.com",
+        "PASSWORD": "123abc",
+        "ID": 21685,
+        "ROLE": "admin"
+    },
+    {
+        "NAME": "yesna",
+        "EMAIL": "yesna@gmail.com",
+        "PASSWORD": "yesna18",
+        "NUMBER": "1234567890",
+        "ID": 41141,
+        "ROLE": "staff"
+    },
+    {
+        "NAME": "bhuri",
+        "EMAIL": "bhuri@gmail.com",
+        "PASSWORD": "bhuri01",
+        "NUMBER": "1234567890",
+        "ID": 37988,
+        "ROLE": "staff"
+    }
+]

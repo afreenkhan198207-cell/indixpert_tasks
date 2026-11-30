@@ -1,0 +1,266 @@
+[
+    {
+        "S.NO": 1,
+        "ITEM": "PANEER BUTTER MASALA",
+        "HALF": 120,
+        "FULL": 220
+    },
+    {
+        "S.NO": 2,
+        "ITEM": "SHAHI PANEER",
+        "HALF": 130,
+        "FULL": 240
+    },
+    {
+        "S.NO": 3,
+        "ITEM": "KADAI PANEER",
+        "HALF": 120,
+        "FULL": 220
+    },
+    {
+        "S.NO": 4,
+        "ITEM": "DAL MAKHANI",
+        "HALF": 100,
+        "FULL": 180
+    },
+    {
+        "S.NO": 5,
+        "ITEM": "DAL TADKA",
+        "HALF": 80,
+        "FULL": 150
+    },
+    {
+        "S.NO": 6,
+        "ITEM": "MIX VEG",
+        "HALF": 100,
+        "FULL": 180
+    },
+    {
+        "S.NO": 7,
+        "ITEM": "MALAI KOFTA",
+        "HALF": 120,
+        "FULL": 220
+    },
+    {
+        "S.NO": 8,
+        "ITEM": "CHANA MASALA",
+        "HALF": 80,
+        "FULL": 150
+    },
+    {
+        "S.NO": 9,
+        "ITEM": "ALOO GOBI",
+        "HALF": 70,
+        "FULL": 130
+    },
+    {
+        "S.NO": 10,
+        "ITEM": "PALAK PANEER",
+        "HALF": 110,
+        "FULL": 200
+    },
+    {
+        "S.NO": 11,
+        "ITEM": "VEG BIRYANI",
+        "HALF": 80,
+        "FULL": 150
+    },
+    {
+        "S.NO": 12,
+        "ITEM": "PANEER BIRYANI",
+        "HALF": 110,
+        "FULL": 200
+    },
+    {
+        "S.NO": 13,
+        "ITEM": "JEERA RICE",
+        "HALF": 60,
+        "FULL": 110
+    },
+    {
+        "S.NO": 14,
+        "ITEM": "PLAIN RICE",
+        "HALF": 50,
+        "FULL": 90
+    },
+    {
+        "S.NO": 15,
+        "ITEM": "FRIED RICE",
+        "HALF": 70,
+        "FULL": 130
+    },
+    {
+        "S.NO": 16,
+        "ITEM": "TANDOORI ROTI",
+        "HALF": 1,
+        "FULL": 10
+    },
+    {
+        "S.NO": 17,
+        "ITEM": "BUTTER ROTI ",
+        "HALF": 15,
+        "FULL": 25
+    },
+    {
+        "S.NO": 18,
+        "ITEM": "PLAIN NAAN",
+        "HALF": 25,
+        "FULL": 50
+    },
+    {
+        "S.NO": 19,
+        "ITEM": "BUTTER NAAN",
+        "HALF": 35,
+        "FULL": 70
+    },
+    {
+        "S.NO": 20,
+        "ITEM": "GARLIC NAAN",
+        "HALF": 40,
+        "FULL": 70
+    },
+    {
+        "S.NO": 21,
+        "ITEM": "CHOCOLATE BROUWNIE",
+        "HALF": 50,
+        "FULL": 90
+    },
+    {
+        "S.NO": 22,
+        "ITEM": "VANILLA ICECREAM",
+        "HALF": 30,
+        "FULL": 50
+    },
+    {
+        "S.NO": 23,
+        "ITEM": "CHOCOLATE ICECREAM",
+        "HALF": 40,
+        "FULL": 60
+    },
+    {
+        "S.NO": 24,
+        "ITEM": "BUTTERSCOTCH ICECREAM",
+        "HALF": 40,
+        "FULL": 70
+    },
+    {
+        "S.NO": 25,
+        "ITEM": "CHOCOLAVA CAKE",
+        "HALF": 60,
+        "FULL": 100
+    },
+    {
+        "S.NO": 26,
+        "ITEM": "RED VELVET CAKE",
+        "HALF": 60,
+        "FULL": 100
+    },
+    {
+        "S.NO": 27,
+        "ITEM": "PINEAPPLE CAKE",
+        "HALF": 25,
+        "FULL": 50
+    },
+    {
+        "S.NO": 28,
+        "ITEM": "FRUIT CUSTERD",
+        "HALF": 30,
+        "FULL": 60
+    },
+    {
+        "S.NO": 29,
+        "ITEM": "CARAMEL PUDDING",
+        "HALF": 40,
+        "FULL": 70
+    },
+    {
+        "S.NO": 30,
+        "ITEM": "DONUT",
+        "HALF": 30,
+        "FULL": 60
+    },
+    {
+        "S.NO": 31,
+        "ITEM": "WAFFLE",
+        "HALF": 60,
+        "FULL": 100
+    },
+    {
+        "S.NO": 32,
+        "ITEM": "VEG NOODLES",
+        "HALF": 50,
+        "FULL": 90
+    },
+    {
+        "S.NO": 33,
+        "ITEM": "HAKKA NOODLES",
+        "HALF": 60,
+        "FULL": 110
+    },
+    {
+        "S.NO": 34,
+        "ITEM": "VEG MANCHURIAN",
+        "HALF": 80,
+        "FULL": 150
+    },
+    {
+        "S.NO": 35,
+        "ITEM": "CHILI PANEER",
+        "HALF": 60,
+        "FULL": 100
+    },
+    {
+        "S.NO": 36,
+        "ITEM": "FRENCH FRIES",
+        "HALF": 40,
+        "FULL": 90
+    },
+    {
+        "S.NO": 37,
+        "ITEM": "VEG BURGER",
+        "HALF": 30,
+        "FULL": 50
+    },
+    {
+        "S.NO": 38,
+        "ITEM": "CHEESE PIZZA",
+        "HALF": 60,
+        "FULL": 100
+    },
+    {
+        "S.NO": 39,
+        "ITEM": "WHITE SAUCE PASTA",
+        "HALF": 40,
+        "FULL": 90
+    },
+    {
+        "S.NO": 40,
+        "ITEM": "RED SAUCE PASTA",
+        "HALF": 50,
+        "FULL": 100
+    },
+    {
+        "S.NO": 41,
+        "ITEM": "SPRING ROLL",
+        "HALF": 40,
+        "FULL": 60
+    },
+    {
+        "S.NO": 42,
+        "ITEM": "COLD COFFEE",
+        "HALF": 50,
+        "FULL": 80
+    },
+    {
+        "S.NO": 43,
+        "ITEM": "MANGO SHAKE",
+        "HALF": 40,
+        "FULL": 70
+    },
+    {
+        "S.NO": 44,
+        "ITEM": "SWEET LASSI",
+        "HALF": 30,
+        "FULL": 50
+    }
+]

@@ -1,0 +1,40 @@
+[str2026-11-24 10:35:01.909134] [error] [update name] = ('afreen@gmail.com', '123abc')[str2026-11-24 10:55:36.926364] [error] [name] sumit@g
+[str2026-11-24 10:55:36.926364] [error] [name] sumit@gmail.com1
+[str2026-11-24 12:04:10.147645] [error] [password] "C:\Program Files\Python314\python.exe" c:/Users/AFREEN/Desktop/assignment/restaurant/authentication/admin.py
+[str2026-11-24 12:07:22.274857] [error] [email] afreen@gmail.com
+[str2026-11-24 12:07:22.274857] [error] [password] "C:\Program Files\Python314\python.exe" c:/Users/AFREEN/Desktop/assignment/restaurant/authentication/admin.py
+[str2026-11-24 12:11:10.483257] [error] [email] afreen@gmail.com
+[str2026-11-24 12:11:10.483257] [error] [email] sumit@gmail.com
+[str2026-11-24 12:11:10.483257] [error] [email] sumit@gmail.com
+[str2026-11-24 19:24:00.066052] [error] afreen@gmail.com 123abc[str2026-11-25 10:31:56.394626] [error] [update name] = ('afreen@gmail.com', '123abc')[str2026-11-25 10:36:51.406017] [error] [update name] = ('afreen@gmail.com', '123abc')[str2026-11-25 11:29:40.958821] [error] [update name] = ('afreen@gmail.com', '123abc')[str2026-11-25 11:31:14.125057] [error] [update name] = ('afreen@gmail.com', '123abc')[str2026-11-25 11:50:54.772500] [error] [update name] = ('afreen@gmail.com', '123abc')[str2026-11-25 11:52:27.987306] [error] [update name] = ('afreen', '')[str2026-11-25 11:54:02.801709] [error] [update name] = ('', '')[str2026-11-25 11:54:27.987307] [error] [update name] = ('1', '')[str2026-11-25 11:56:10.327809] [error] [update name] = ('', '')[str2026-11-25 11:58:17.076972] [error] [update name] = ('', '')[str2026-11-25 12:05:06.851510] [error] [update name] = ('', '')[str2026-11-25 12:05:08.963105] [error] [full price] "C:\Program Files\Python314\python.exe" c:/Users/AFREEN/Desktop/assignment/main.py
+[str2026-11-25 12:17:18.105313] [error] [update name] = ('', '')[str2026-11-25 12:19:21.208225] [error] [update name] = ('1', '')[str2026-11-25 12:21:11.337832] [error] [update name] = ('', '')[str2026-11-25 12:21:58.185322] [error] [update name] = ('', '')[str2026-11-25 12:25:00.976109] [error] [update name] = ('', '')[str2026-11-25 12:33:21.769741] [error] [update name] = ('', '')[str2026-11-25 12:34:08.282126] [error] [update name] = ('', '')[str2026-11-25 12:37:02.338781] [error] [update name] = ('', '')[str2026-11-25 12:37:26.094277] [error] [update name] = ('', '')[str2026-11-25 12:37:38.210690] [error] [update name] = ('', '')[str2026-11-25 12:38:54.630204] [error] [update name] = ('', '')[str2026-11-25 12:39:38.377402] [error] [update name] = ('', '')[str2026-11-26 10:41:08.051252] [error] "C:\Program Files\Python314\python.exe" c:/Users/AFREEN/Desktop/assignment/main.py
+[str2026-11-26 10:50:22.948830] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 10:52:02.605393] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 11:00:27.976991] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 11:04:45.267725] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 11:07:17.961491] [error] 63267
+[str2026-11-26 11:07:17.961491] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 11:08:59.992067] [error] [ITEM] FULL
+[str2026-11-26 11:11:41.041769] [error] [ITEM] 63267
+[str2026-11-26 11:11:41.041769] [error] [ITEM] 63267
+[str2026-11-26 11:15:23.523348] [error] [ITEM] 63267
+[str2026-11-26 11:15:23.523348] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 11:15:23.523348] [error] "C:\Program Files\Python314\python.exe" c:/Users/AFREEN/Desktop/assignment/main.py
+[str2026-11-26 11:23:48.429752] [error] [ITEM] CHEESE PIZZA
+[str2026-11-26 11:23:48.429752] [error] [ITEM] FULL
+[str2026-11-26 11:23:48.429752] [error] [ITEM] 63267
+[str2026-11-26 11:33:20.882743] [error] [ITEM] 63267
+[str2026-11-26 14:50:11.763720] [error] [update name] = ('asfiya@gmail.com', 'asfiya11')[str2026-11-26 14:53:29.836974] [error] [update name] = ('asfiya@gmail.com', 'asfiya11')[str2026-11-26 14:53:55.572487] [error] [ITEM] cheese pizza
+[str2026-11-26 14:56:39.627215] [error] [update name] = ('afreen', 'afreen')[str2026-11-26 14:59:44.691715] [error] [update name] = ('AFREEN@GMAIL.COM', 'AFREEN')[str2026-11-26 15:08:55.026088] [error] [update name] = ('afreen@gmail.com', '123asd')[str2026-11-27 09:46:29.217275] [error] [full price] DAL TADKA
+[str2026-11-27 09:46:29.217275] [error] [ITEM] DAL TADKA
+[str2026-11-27 09:46:29.217275] [error] [ITEM] 80
+[str2026-11-27 09:52:58.892624] [error] [ITEM] 80
+[str2026-11-27 09:54:32.577459] [error] [ITEM] 80
+[str2026-11-27 09:56:42.344360] [error] [ITEM] MOMOS
+[str2026-11-27 09:56:42.344360] [error] [ITEM] 80
+[str2026-11-27 09:56:42.344360] [error] [ITEM] <function Menu.update.<locals>.half at 0x000002052A82BE20>
+[str2026-11-27 11:40:55.903809] [error] [name] 12345677890
+[str2026-11-27 11:46:40.656875] [error] [update name] = ('yesna@gmail.com', 'yesna18')[str2026-11-27 11:46:40.656875] [error] [update name] = ('yesna@gmail.com', 'yesna18')[str2026-11-27 11:46:40.656875] [error] [update name] = ('yesna@gmail.com', 'yesna18')[str2026-11-27 12:03:44.320780] [error] [update name] = ('', '')[str2026-11-27 12:17:46.172093] [error] [update name] = ('', '')[str2026-11-27 12:17:57.681163] [error] BHURI 62126
+[str2026-11-27 12:17:57.681163] [error] BHURI 62126
+[str2026-11-27 12:17:57.681163] [error] BHURI 62126
+[str2026-11-27 12:20:16.513477] [error] 1,DONUT,HALF[str2026-11-27 12:20:16.513477] [error] 1,DONUT,HALF[str2026-11-27 14:54:36.269863] [error] 1,DONUT,HALF[str2026-11-27 14:54:36.269863] [error] 1,DONUT,HALF[str2026-11-27 14:59:38.808263] [error] 1,DONUT,HALF[str2026-11-27 14:59:38.808263] [error] 1,DONUT,HALF[str2026-11-28 10:16:04.322543] [error] 1,DONUT,HALF[str2026-11-28 10:40:15.307350] [error] 1,DONUT,HALF[str2026-11-28 10:58:45.858069] [error] [update name] = ('yesna', '')[str2026-11-28 11:00:08.770259] [error] 43383[str2026-11-28 11:00:26.851095] [error] [update name] = ('', '')[str2026-11-28 11:01:22.602447] [error] [update name] = ('', '')[str2026-11-28 11:01:56.718096] [error] [update name] = ('', '')[str2026-11-28 11:02:30.163219] [error] 23440[str2026-11-28 11:04:21.435394] [error] 23440[str2026-11-28 11:07:58.355522] [error] 23440[str2026-11-28 11:09:17.752112] [error] 23440[str2026-11-28 11:14:39.033001] [error] 23440[str2026-11-28 11:15:04.060412] [error] 23440[str2026-11-28 11:15:24.256003] [error] 23440[str2026-11-28 11:25:11.859594] [error] 3[str2026-11-28 11:27:43.626525] [error] 43383[str2026-11-28 11:36:41.376095] [error] [update name] = ('', '')[str2026-11-28 11:37:46.506698] [error] [update name] = ('', '')
